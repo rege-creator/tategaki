@@ -5,8 +5,8 @@
 
 ## インストール方法
 ```bash
-git clone https://github.com/rege-creator/tategaki.git
-cd tategaki
+$ git clone https://github.com/rege-creator/tategaki.git
+$ cd tategaki
 ```
 
 ## 使い方
